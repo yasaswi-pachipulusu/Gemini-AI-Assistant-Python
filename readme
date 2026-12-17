@@ -1,0 +1,119 @@
+# Gemini AI Assistant – Python & Gemini API
+
+## Project Overview
+Gemini AI Assistant is a Python-based conversational application integrated with the Google Gemini API. It allows users to ask questions and receive AI-generated responses through an interactive command-line interface.
+
+The application is designed to provide beginner-friendly explanations, maintain conversation history, and offer simple commands for managing chat sessions.
+
+## Features
+- **AI-Powered Conversations:** Get intelligent responses using the Google Gemini API.
+- **Interactive Chat:** Ask questions directly through the terminal.
+- **Conversation History:** Automatically save user questions and AI responses.
+- **Date & Time Tracking:** Store the date and time of each conversation.
+- **Reset Chat:** Start a fresh conversation.
+- **View History:** Access previously saved conversations.
+- **Clear History:** Clear saved conversation records.
+- **Help Command:** Display available commands.
+- **Error Handling:** Handle common API and application errors.
+- **Beginner-Friendly Responses:** Receive explanations in simple English.
+
+## Technologies Used
+- Python
+- Google Gemini API
+- Google Gen AI SDK
+- Python-dotenv
+- VS Code
+
+## Project Structure
+
+```text
+Gemini_API_project/
+│
+├── app.py
+├── .env
+├── .gitignore
+├── requirements.txt
+├── README.md
+└── chat_history.txt
+```
+
+*Note: The `.env` file and private chat history are excluded from GitHub.*
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd Gemini_API_project
+```
+
+### 3. Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate the Virtual Environment
+
+Windows PowerShell:
+
+```powershell
+venv\Scripts\Activate.ps1
+```
+
+### 5. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Configure Gemini API Key
+
+Create a `.env` file in the project folder and add:
+
+```env
+GEMINI_API_KEY=your_api_key_here
+```
+
+Replace `your_api_key_here` with your own Gemini API key.
+
+### 7. Run the Application
+
+```bash
+python app.py
+```
+
+## Available Commands
+
+| Command | Description |
+|---|---|
+| `help` | Display available commands |
+| `history` | View saved conversations |
+| `reset` | Start a new chat session |
+| `clear` | Clear conversation history |
+| `exit` | Exit the application |
+
+## Learning Outcomes
+- Learned how to integrate a third-party AI API using Python.
+- Practiced working with environment variables to protect API credentials.
+- Implemented an interactive conversational application.
+- Learned to save and manage chat history using file handling.
+- Improved Python exception handling and project organization.
+
+## Future Enhancements
+- Develop a graphical user interface using Flask or Streamlit.
+- Add support for exporting conversations.
+- Improve conversation management.
+- Add additional AI-powered features.
+
+## Author
+**Yasaswi Pachipulusu**
+
+## Acknowledgement
+This project was developed as a hands-on learning project to explore Generative AI, Python programming, and API integration using Google Gemini.
